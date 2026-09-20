@@ -29,5 +29,5 @@ Project ko apne local environment mein setup karne ke liye nimnlikhit steps foll
 
 1. **Repository Clone Karein:**
    ```bash
-   git clone [https://github.com/Axoineo/dikho.git](https://github.com/Axoineo/dikho.git)
+   git clone https://github.com/Axoineo/dikho.git
    cd dikho
