@@ -1,20 +1,24 @@
-### 📌 Main Menu
-- [🏠 Home](Home)
-- [✨ Features & Overview](Features)
-- [📞 Support & Issues](Support)
+### Main Menu
+- [Home](Home)
+- [Project Overview](Overview)
+- [System Architecture](Architecture)
 
----
+***
 
-### 🛠️ Developer Guide
-- [🚀 Deployment (Cloudflare)](Deployment)
-- [🤖 Python Automation Scripts](Automation)
-- [🗄️ Database & Schema](Database-Schema)
+### Engineering & Deployment
+- [Local Development Setup](Local-Setup)
+- [Cloudflare Pages & Wrangler CLI](Cloudflare-Deployment)
+- [Database Schema & Models](Database-Schema)
+- [Python Automation & Batch Scripts](Automation-Scripts)
 
----
+***
 
-### 📊 Management & CRM
-- [👥 Team Productivity](Team)
-- [📈 Ad Campaigns](Campaigns)
+### Operations & Internal Tools
+- [AI Studio Internal Applications](AI-Tools)
+- [Campaign & Productivity Tracking](Operations)
 
----
-**[🔥 Dikho Project Workspace]**
+***
+
+### Resources
+- [API Documentation](API-Docs)
+- [Troubleshooting & Issue Tracking](Support)
