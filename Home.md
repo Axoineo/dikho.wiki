@@ -27,7 +27,7 @@ Google AI Studio is being used to develop custom internal software applications 
 
 Follow the steps below to set up the project in your local environment:
 
-1. **Clone the Repository:**
+1. **Clone the Repository & Run :**
    ```bash
    git clone https://github.com/Axoineo/dikho.git
    ```
