@@ -1,33 +1,34 @@
 # Dikho Project Documentation
 
-Yeh Dikho project ka official wiki page hai. Is page mein project ke architecture, core features, aur development setup ki technical details di gayi hain.
+This is the official wiki page for the Dikho project. This page provides technical details regarding the project's architecture, core features, and development setup.
 
 ---
 
 ## Project Overview
-Dikho ek internal web application aur automation system hai. Iska primary objective workflows ko optimize karna, batch document retrieval ko automate karna, aur complex data structures ko efficiently manage karna hai.
+Dikho is an internal web application and automation system. Its primary objective is to optimize workflows, automate batch document retrieval, and efficiently manage complex data structures.
 
 ## Core Features & Technologies
 
 ### 1. Automation & Scripting
-Company ke purchase orders aur vendor tax invoices ke batch downloads ko automate karne ke liye Python scripts ka upyog kiya gaya hai. Is process mein fast aur efficient data retrieval ensure karne ke liye `requests.Session`, `HTTPAdapter`, aur `ThreadPoolExecutor` ka implemention kiya gaya hai.
+Python scripts are used to automate the batch downloads of the company's purchase orders and vendor tax invoices. To ensure fast and efficient data retrieval in this process, `requests.Session`, `HTTPAdapter`, and `ThreadPoolExecutor` have been implemented.
 
 ### 2. Database Schema
-System mein vendors, sales, sales orders, aur purchase orders ke liye ek detailed database layout design kiya gaya hai. Data integrity maintain karne ke liye `salesorders` table mein primary key constraints ko strictly handle kiya jata hai.
+A detailed database layout has been designed in the system for vendors, sales, sales orders, and purchase orders. To maintain data integrity, primary key constraints are strictly handled in the `salesorders` table.
 
 ### 3. CRM & Operations (Airtable)
-User data collection, marketing campaigns, team productivity tracking, aur social media management ke liye Airtable aur custom web forms ka extensive integration kiya gaya hai. 
+Airtable and custom web forms have been extensively integrated for user data collection, marketing campaigns, team productivity tracking, and social media management. 
 
 ### 4. Custom Internal Tools
-Custom internal software applications aur workflows develop karne ke liye Google AI Studio ka upyog kiya ja raha hai, jisse bina deep programming knowledge ke bhi complex management tasks easily execute kiye ja sakein.
+Google AI Studio is being used to develop custom internal software applications and workflows, enabling the easy execution of complex management tasks even without deep programming knowledge.
 
 ---
 
 ## Local Development Setup
 
-Project ko apne local environment mein setup karne ke liye nimnlikhit steps follow karein:
+Follow the steps below to set up the project in your local environment:
 
-1. **Repository Clone Karein:**
+1. **Clone the Repository:**
    ```bash
-   git clone https://github.com/Axoineo/dikho.git
+   git clone [https://github.com/Axoineo/dikho.git](https://github.com/Axoineo/dikho.git)
    cd dikho
+   ```
