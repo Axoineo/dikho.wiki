@@ -1,6 +1,6 @@
 ***
 
-**Dikho Internal Workspace** | Maintained by the Engineering Team
+**Dikho Internal Workspace** | Maintained by the Technical Team
 
 [Return to Home](Home) • [Report an Issue](Support) • [System Architecture](Architecture) • [API Guidelines](API-Docs)
 
