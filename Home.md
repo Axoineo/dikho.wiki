@@ -29,6 +29,8 @@ Follow the steps below to set up the project in your local environment:
 
 1. **Clone the Repository:**
    ```bash
-   git clone [https://github.com/Axoineo/dikho.git](https://github.com/Axoineo/dikho.git)
+   git clone https://github.com/Axoineo/dikho.git
+   ```
+   ```bash
    cd dikho
    ```
