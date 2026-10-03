@@ -34,3 +34,9 @@ Follow the steps below to set up the project in your local environment:
    ```bash
    cd dikho
    ```
+   ```bash
+   npm install
+   ```
+   ```bash
+   npm run dev
+   ```
